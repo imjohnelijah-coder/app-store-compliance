@@ -1,0 +1,836 @@
+{
+  ".github/FUNDING.yml": {
+    "mtime": 1796958573.9151254,
+    "seen": 1796958602.7740216,
+    "ast_hash": "f466fdbe5b2d9d072c982701629c3d74",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/config.yml": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.7740283,
+    "ast_hash": "a58b47c3d59071bcc435c6c9c86bb4d8",
+    "semantic_hash": ""
+  },
+  ".github/dependabot.yml": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.7740312,
+    "ast_hash": "ee0ab864de08254dfdc096250b87bdaa",
+    "semantic_hash": ""
+  },
+  ".github/scripts/no-ai-attribution.sh": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.7740326,
+    "ast_hash": "1ee9ebee378532fc3e4b3d240be28188",
+    "semantic_hash": ""
+  },
+  ".github/workflows/ci.yml": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.7740335,
+    "ast_hash": "b000b5bd6bd483019fa52007ef8ee7b5",
+    "semantic_hash": ""
+  },
+  ".github/workflows/close-unknown-bot-prs.yml": {
+    "mtime": 1796958573.9154189,
+    "seen": 1796958602.7740347,
+    "ast_hash": "cdf9a53a5eb20e4e07ab8256a1a146e6",
+    "semantic_hash": ""
+  },
+  ".github/workflows/no-ai-attribution.yml": {
+    "mtime": 1796958573.9154189,
+    "seen": 1796958602.774036,
+    "ast_hash": "8f5983843b68e1a13448ea889a80e7c8",
+    "semantic_hash": ""
+  },
+  "agent-os/hooks/app-store-compliance-guard-test.sh": {
+    "mtime": 1796958573.9161887,
+    "seen": 1796958602.774037,
+    "ast_hash": "5576b5779ac1046cb870e01dbadbfb91",
+    "semantic_hash": ""
+  },
+  "agent-os/hooks/app-store-compliance-guard.sh": {
+    "mtime": 1796958573.9168878,
+    "seen": 1796958602.774061,
+    "ast_hash": "f32df11e68bd66b467686b8e1a302651",
+    "semantic_hash": ""
+  },
+  "data/detection-recipes.json": {
+    "mtime": 1796958573.917512,
+    "seen": 1796958602.774063,
+    "ast_hash": "ef8f66bf04d657302831021cda0a4ff9",
+    "semantic_hash": ""
+  },
+  "data/regulatory-deadlines.json": {
+    "mtime": 1796958573.9205549,
+    "seen": 1796958602.7740645,
+    "ast_hash": "df3225bfdadb695a9ad7253b8e0e8e92",
+    "semantic_hash": ""
+  },
+  "data/rejection-patterns.json": {
+    "mtime": 1796958573.9207883,
+    "seen": 1796958602.7740667,
+    "ast_hash": "661c153d487924223a08fd7b15b9255c",
+    "semantic_hash": ""
+  },
+  "data/ruling-register.json": {
+    "mtime": 1796958573.9207883,
+    "seen": 1796958602.7740676,
+    "ast_hash": "65b6a8e127703f296ae7158ee2140159",
+    "semantic_hash": ""
+  },
+  "docs/_config.yml": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7740686,
+    "ast_hash": "3127f398f8ebae90f6e0515df3164601",
+    "semantic_hash": ""
+  },
+  "evals/gold-cases.json": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7740698,
+    "ast_hash": "a7062f43a3ca05cd86ecbeb0dfb246ea",
+    "semantic_hash": ""
+  },
+  "scripts/accessibility-audit-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774071,
+    "ast_hash": "8222059d6ae1eab51a5ab6a092382fff",
+    "semantic_hash": ""
+  },
+  "scripts/accessibility-audit.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740722,
+    "ast_hash": "8c02baf690112e4bda2c54ed92f13ce6",
+    "semantic_hash": ""
+  },
+  "scripts/check-docs-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774073,
+    "ast_hash": "7587486371ef4b1ca3555015cbdc974d",
+    "semantic_hash": ""
+  },
+  "scripts/check-docs.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740738,
+    "ast_hash": "51f903d2206e93202643dcbecb52fd02",
+    "semantic_hash": ""
+  },
+  "scripts/deadline-checker-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740748,
+    "ast_hash": "00fac3c2d327b0d3cc6e10f1b073e066",
+    "semantic_hash": ""
+  },
+  "scripts/deadline-checker.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774076,
+    "ast_hash": "69c1fc3a5f6e5a9c0327593b885bc92f",
+    "semantic_hash": ""
+  },
+  "scripts/eval-scorecard.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774077,
+    "ast_hash": "b59a4868bd55df6cde386c8823c4d441",
+    "semantic_hash": ""
+  },
+  "scripts/fleet-sweep-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740781,
+    "ast_hash": "1237b77a588472fb3462ee42fa9c38d7",
+    "semantic_hash": ""
+  },
+  "scripts/fleet-sweep.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774079,
+    "ast_hash": "72238011208577afca7f0c3a9220dc5a",
+    "semantic_hash": ""
+  },
+  "scripts/generate-references.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740798,
+    "ast_hash": "9d4c65a326f55c2919a81d20cf9ec616",
+    "semantic_hash": ""
+  },
+  "scripts/generate-timeline.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740808,
+    "ast_hash": "b94994f4ba8ff1cc47354c1189a643ec",
+    "semantic_hash": ""
+  },
+  "scripts/install-harness-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740817,
+    "ast_hash": "45c9613bd28a3c363a00c37b5c5f43bc",
+    "semantic_hash": ""
+  },
+  "scripts/install-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740827,
+    "ast_hash": "2a6a5c7cec8baa797cbd282ec225e3dd",
+    "semantic_hash": ""
+  },
+  "scripts/install.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740836,
+    "ast_hash": "07490705ebfba424b719463a82afb62c",
+    "semantic_hash": ""
+  },
+  "scripts/install_harness.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740843,
+    "ast_hash": "cb500ea454f0922c31d2931388950bb7",
+    "semantic_hash": ""
+  },
+  "scripts/metadata-audit-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774085,
+    "ast_hash": "dcfb3631d4e018c78f9b53762456785c",
+    "semantic_hash": ""
+  },
+  "scripts/metadata-audit.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774086,
+    "ast_hash": "b4e585a2a77a7db4d323e6c049a6652f",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-ai-policy-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774087,
+    "ast_hash": "6d3a4ffdc915ac143db66fec4ac5e679",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-ai-policy.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740877,
+    "ast_hash": "3d0dc5d8d7d4f0af91f6d56206a44621",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-android-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740884,
+    "ast_hash": "5db0f5789ce8602c910cac55d3354e43",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-android.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740896,
+    "ast_hash": "3e3088e4b5b01293c0b5ed45c1d8cd6f",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-no-write-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740903,
+    "ast_hash": "602342e2386c986ee59daf6dd07a0c82",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-privacy-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774091,
+    "ast_hash": "49e7de2ec798c76d7476477461b2d89e",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-privacy.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740917,
+    "ast_hash": "dfcadac9c3991b85f98ed33b36888a63",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-regulatory-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774093,
+    "ast_hash": "80c1eb4f204d9595a1f07bae10df379b",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-regulatory.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740936,
+    "ast_hash": "a6f935e4ac3389f5c9b29e3a38629921",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-security-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740946,
+    "ast_hash": "202cb788f4145e1b1145b90489b2d8cf",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-security.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7740953,
+    "ast_hash": "2cd43cb16d7238be5f2c03f7f10290f7",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-simulated-notice-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774099,
+    "ast_hash": "16d2be80c857056d34776378c604318b",
+    "semantic_hash": ""
+  },
+  "scripts/monitor-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741003,
+    "ast_hash": "13b3603f7e34d052b296c801325920c1",
+    "semantic_hash": ""
+  },
+  "scripts/monitor.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741013,
+    "ast_hash": "14264916ec8c2a269f5749fc35045283",
+    "semantic_hash": ""
+  },
+  "scripts/pull-metadata-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774102,
+    "ast_hash": "99107caf6645f25311388d40fc1098e0",
+    "semantic_hash": ""
+  },
+  "scripts/pull-metadata.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774103,
+    "ast_hash": "684d7e584a2ba874700f035ec5254d17",
+    "semantic_hash": ""
+  },
+  "scripts/release-audit-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741039,
+    "ast_hash": "2c0dab5757db422725023c02f52d0362",
+    "semantic_hash": ""
+  },
+  "scripts/release-audit.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741048,
+    "ast_hash": "bc00eb6ca3837e63aa9a6a08ec01aa4e",
+    "semantic_hash": ""
+  },
+  "scripts/ruling-register-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741058,
+    "ast_hash": "ea7c16e7bdc0f2ba2f117a9a1eecabe6",
+    "semantic_hash": ""
+  },
+  "scripts/ruling-register.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741067,
+    "ast_hash": "f4c5325b67b4a30ab646470c3877bdb9",
+    "semantic_hash": ""
+  },
+  "scripts/run-monitor-tests.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741075,
+    "ast_hash": "f64a3cbab92a3a5171a0c1f8a076b0ee",
+    "semantic_hash": ""
+  },
+  "scripts/test-deadline-checker.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741084,
+    "ast_hash": "60cabc4b60d8afce98071baf4b92796c",
+    "semantic_hash": ""
+  },
+  "scripts/test-eval-scorecard.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741091,
+    "ast_hash": "28f4821e262c076567fb4e6e7a940f34",
+    "semantic_hash": ""
+  },
+  "scripts/test-fleet-attestations.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741103,
+    "ast_hash": "489cca56a3964819cda8739285fe8e20",
+    "semantic_hash": ""
+  },
+  "scripts/test-generate-timeline.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774111,
+    "ast_hash": "82595813f659ecfec10c98d606231772",
+    "semantic_hash": ""
+  },
+  "scripts/test-release-audit-area.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774112,
+    "ast_hash": "2e377341380533e47c3b9577a590e269",
+    "semantic_hash": ""
+  },
+  "scripts/test-ruling-register-scope.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741127,
+    "ast_hash": "e8e0fd1ef97986b6a7698c5007b61f0f",
+    "semantic_hash": ""
+  },
+  "scripts/test-validate.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774114,
+    "ast_hash": "554a8096f6141f1f2affc5d3ebca98ed",
+    "semantic_hash": ""
+  },
+  "scripts/validate-privacy-manifest-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741146,
+    "ast_hash": "1fc87f85e0f799f18bd830650f10577e",
+    "semantic_hash": ""
+  },
+  "scripts/validate-privacy-manifest.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741156,
+    "ast_hash": "2c4b9eb19543f7c4a12b6495635f94f9",
+    "semantic_hash": ""
+  },
+  "scripts/validate.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741165,
+    "ast_hash": "09db3d27f0b98f2d96117b4ccb8a4d45",
+    "semantic_hash": ""
+  },
+  "scripts/verify-citations-test.sh": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.774118,
+    "ast_hash": "bda1cab78d4ced13ad7b2ac8076ceade",
+    "semantic_hash": ""
+  },
+  "scripts/verify-citations.py": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741187,
+    "ast_hash": "e84e56d3adf8e84becf516a707befbac",
+    "semantic_hash": ""
+  },
+  "templates/app-review-readiness.json": {
+    "mtime": 1796958573.9278963,
+    "seen": 1796958602.7741194,
+    "ast_hash": "74b216099174509ea6f880ad159a6771",
+    "semantic_hash": ""
+  },
+  "templates/fleet.example.json": {
+    "mtime": 1796958573.9278963,
+    "seen": 1796958602.7741203,
+    "ast_hash": "618066c673b3fcfd50564d564e7a422c",
+    "semantic_hash": ""
+  },
+  "templates/waivers.example.json": {
+    "mtime": 1796958573.9278963,
+    "seen": 1796958602.7741213,
+    "ast_hash": "7991febfbb8ac4b6c902255cd97b003b",
+    "semantic_hash": ""
+  },
+  ".github/CODE_OF_CONDUCT.md": {
+    "mtime": 1796958573.9151254,
+    "seen": 1796958602.7741222,
+    "ast_hash": "125ff0c0b1d5e89ce2a962d008d93e23",
+    "semantic_hash": ""
+  },
+  ".github/CONTRIBUTING.md": {
+    "mtime": 1796958573.9151254,
+    "seen": 1796958602.7741234,
+    "ast_hash": "309b8528ab29e6ae8fc34e31b0a0d86a",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/citation-problem.md": {
+    "mtime": 1796958573.9151254,
+    "seen": 1796958602.7741246,
+    "ast_hash": "d734736c6f4b846de4980a6b6a5916ad",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/pattern-contribution.md": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.7741253,
+    "ast_hash": "8f9915462add3473968d9564e1897de0",
+    "semantic_hash": ""
+  },
+  ".github/ISSUE_TEMPLATE/tooling-bug.md": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.774126,
+    "ast_hash": "fe5c1f63b8d4954b49b6dd7433ffda48",
+    "semantic_hash": ""
+  },
+  ".github/PULL_REQUEST_TEMPLATE.md": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.7741272,
+    "ast_hash": "61d2eb772224db2c89b54e39046c7a86",
+    "semantic_hash": ""
+  },
+  ".github/SECURITY.md": {
+    "mtime": 1796958573.915249,
+    "seen": 1796958602.7741282,
+    "ast_hash": "ea7f115ebdfd23cf6e566b94d4fb6fac",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796958573.9154189,
+    "seen": 1796958602.774129,
+    "ast_hash": "a9971e575c8594392fc17e11ad834671",
+    "semantic_hash": ""
+  },
+  "CHANGELOG.md": {
+    "mtime": 1796958573.9154189,
+    "seen": 1796958602.7741299,
+    "ast_hash": "19c2ba7cf1aa06bc8404906cbb63b037",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796958573.9154189,
+    "seen": 1796958602.774131,
+    "ast_hash": "648dc7e51d59a2725044f82efe44d67c",
+    "semantic_hash": ""
+  },
+  "agent-os/commands/app-store-audit.md": {
+    "mtime": 1796958573.9161887,
+    "seen": 1796958602.7741318,
+    "ast_hash": "506ebbcea20dfed5e5bc2ce4e491fec4",
+    "semantic_hash": ""
+  },
+  "agent-os/skill/SKILL.md": {
+    "mtime": 1796958573.9168878,
+    "seen": 1796958602.7741327,
+    "ast_hash": "9381528027614f6423184565f40217b2",
+    "semantic_hash": ""
+  },
+  "docs/ACCESSIBILITY.md": {
+    "mtime": 1796958573.9207883,
+    "seen": 1796958602.7741337,
+    "ast_hash": "07a5b70f4a2db732fe751f641534ea8e",
+    "semantic_hash": ""
+  },
+  "docs/ADVANCED-2026.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741349,
+    "ast_hash": "aa7d20df0f374980dc1efceb42b541ab",
+    "semantic_hash": ""
+  },
+  "docs/AI-POLICY-MIGRATION.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741358,
+    "ast_hash": "522a21b445e062e018058e0f053aa239",
+    "semantic_hash": ""
+  },
+  "docs/ANDROID-POLICY-MIGRATION.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741368,
+    "ast_hash": "f3119163b9fb4d2cb0ce12c8fb0d66b4",
+    "semantic_hash": ""
+  },
+  "docs/APPLE.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741375,
+    "ast_hash": "ae43f13b17dd135315ada24712a415e9",
+    "semantic_hash": ""
+  },
+  "docs/BY-APP-TYPE.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741387,
+    "ast_hash": "915f0ea325de6b18a4de70f4f0803e2d",
+    "semantic_hash": ""
+  },
+  "docs/COMPETITIVE-GAP-ANALYSIS.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741406,
+    "ast_hash": "c7c2838e7ab3120ede7478951ee7379c",
+    "semantic_hash": ""
+  },
+  "docs/CREDITS.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741418,
+    "ast_hash": "8730b0efb7d77090e3d17d2b6f12c318",
+    "semantic_hash": ""
+  },
+  "docs/CROSS-PLATFORM-FRAMEWORKS.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741427,
+    "ast_hash": "24ec7945a7529a42e7c19a7e6ed89d92",
+    "semantic_hash": ""
+  },
+  "docs/EU-REGULATORY-2026.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741435,
+    "ast_hash": "a8cc0896a97756a990df8fabf34d03f5",
+    "semantic_hash": ""
+  },
+  "docs/FAQ.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741444,
+    "ast_hash": "fe20bd2a778fa37cc1512472b55d42b7",
+    "semantic_hash": ""
+  },
+  "docs/FLEET-SWEEP.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741456,
+    "ast_hash": "8059e7cdad7ceb5aa42b84f1d13aaf21",
+    "semantic_hash": ""
+  },
+  "docs/GAMBLING-MATRIX.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741463,
+    "ast_hash": "f3ad4dde2f50c46a8011a156b66efd52",
+    "semantic_hash": ""
+  },
+  "docs/GAP-ANALYSIS-2026-09.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.774147,
+    "ast_hash": "bbde797b8d2240d9b877bb795e83443a",
+    "semantic_hash": ""
+  },
+  "docs/GAP-ANALYSIS-2026-11.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741477,
+    "ast_hash": "d42eb0471f43958b37060eb2aaf68ad5",
+    "semantic_hash": ""
+  },
+  "docs/GLOBAL-REGULATORY-2026.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.774149,
+    "ast_hash": "bf0bea1e66cc2fc61627c1116b217f33",
+    "semantic_hash": ""
+  },
+  "docs/GOOGLE-PLAY.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741497,
+    "ast_hash": "56727c08df458e4cc55c4cb62155cdb7",
+    "semantic_hash": ""
+  },
+  "docs/MISTAKE-PATTERNS.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741506,
+    "ast_hash": "14723259fc92b92fd40fec4e73f77ca0",
+    "semantic_hash": ""
+  },
+  "docs/MOBILE-PRIVACY-MONITOR-2026.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741513,
+    "ast_hash": "482dd94eec0dd6c234d9c544a5e26f73",
+    "semantic_hash": ""
+  },
+  "docs/MOBILE-SECURITY-2026.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741523,
+    "ast_hash": "d64bd9a02a64319e9f14f8ef63b0e46e",
+    "semantic_hash": ""
+  },
+  "docs/OPEN-SOURCE-PATTERNS.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741532,
+    "ast_hash": "b57723d131db4de91412fd1d1117c662",
+    "semantic_hash": ""
+  },
+  "docs/OTHER-STORES.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741542,
+    "ast_hash": "dab6679eea4fd6fae0735745284c4e19",
+    "semantic_hash": ""
+  },
+  "docs/PLATFORM-MECHANICS-2026.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741556,
+    "ast_hash": "7f0a43e8e929e8c05cf5057de6fa0780",
+    "semantic_hash": ""
+  },
+  "docs/PRE-SUBMISSION-CHECKLIST.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741566,
+    "ast_hash": "ff9794cc47147e23b6e9e19b877b2218",
+    "semantic_hash": ""
+  },
+  "docs/PRIVACY-POLICY-MIGRATION.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741573,
+    "ast_hash": "ca30bf5af78e701e471485482631687a",
+    "semantic_hash": ""
+  },
+  "docs/REGULATORY-GAP-REPORT-2026.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.774158,
+    "ast_hash": "bca47bffda02d318bc670e7ce859845f",
+    "semantic_hash": ""
+  },
+  "docs/REGULATORY-TIMELINE.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.774159,
+    "ast_hash": "fbf84624c8c146a91080210578a37729",
+    "semantic_hash": ""
+  },
+  "docs/RULING-REGISTER.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.77416,
+    "ast_hash": "8b59e17d4bde08f5e2c5dad28bcd42fa",
+    "semantic_hash": ""
+  },
+  "docs/SECURITY-POLICY-MIGRATION.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741606,
+    "ast_hash": "07196f2d8f14182a7632f40c32ec1cb0",
+    "semantic_hash": ""
+  },
+  "docs/WHAT-THE-SCAN-PROVES.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741613,
+    "ast_hash": "f3e6a5775d45808b2307613374467dd3",
+    "semantic_hash": ""
+  },
+  "docs/ed58fe78607df9d92fc534bf9ac7b976.txt": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741625,
+    "ast_hash": "b8f6bbe50d0909dea6244037c280ec04",
+    "semantic_hash": ""
+  },
+  "docs/index.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741635,
+    "ast_hash": "7dcceeb80c022864b7a3afd650c953c7",
+    "semantic_hash": ""
+  },
+  "docs/llms.txt": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741644,
+    "ast_hash": "535c6bb048e29a9f29020147a1b83501",
+    "semantic_hash": ""
+  },
+  "docs/questions.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741654,
+    "ast_hash": "a7691820d07a1164fd63ed43f77c49d8",
+    "semantic_hash": ""
+  },
+  "references/README.md": {
+    "mtime": 1796958573.9213336,
+    "seen": 1796958602.7741666,
+    "ast_hash": "c44122d622ed3ac0205e1af5dcbf4a8f",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/ai-and-generative-apps.md": {
+    "mtime": 1796958573.9242606,
+    "seen": 1796958602.7741673,
+    "ast_hash": "86a40f3ec6c7276ed6aa89b1e47246ab",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/crypto-finance-and-trading.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.774168,
+    "ast_hash": "c3bbc38c9adeef10e25afa408ba30ee4",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/games.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741687,
+    "ast_hash": "2bc0a5e58d97d858937aae0c59b75c14",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/health-fitness-and-medical.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741697,
+    "ast_hash": "1025d9156864ae88d2c57492dfb5ee58",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/kids-category-and-families.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741706,
+    "ast_hash": "766e85d3dd17b0b56758ba6d2f1e5f2e",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/macos-and-the-mac-app-store.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741716,
+    "ast_hash": "c4a75001da03eb03b4acf5d3f60faf65",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/social-and-user-generated-content.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741723,
+    "ast_hash": "f28cdb558be3c0b0c775e53f1708ae03",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/subscriptions-and-in-app-purchase.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741733,
+    "ast_hash": "a1c3c357686058998d4f4034e2023cbf",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/universal-every-app.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741742,
+    "ast_hash": "63abd29ae11c2c072072e3ef6dafc956",
+    "semantic_hash": ""
+  },
+  "references/guidelines/by-app-type/vpn-and-networking.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.774175,
+    "ast_hash": "8f476cfafade83890c53b293e2ae1951",
+    "semantic_hash": ""
+  },
+  "references/rules/android.md": {
+    "mtime": 1796958573.9243166,
+    "seen": 1796958602.7741756,
+    "ast_hash": "e88d43d5e18490052ae8b4c84a79d2a7",
+    "semantic_hash": ""
+  },
+  "references/rules/design.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.7741764,
+    "ast_hash": "0d1d0bc7927dbb7b2f6a317514c31096",
+    "semantic_hash": ""
+  },
+  "references/rules/entitlements.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.7741773,
+    "ast_hash": "a093a2bcaeb446d99e46e5859a3e9ce4",
+    "semantic_hash": ""
+  },
+  "references/rules/export.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.774178,
+    "ast_hash": "2ac2ce1f4c0a54eb78f1d989978b0f20",
+    "semantic_hash": ""
+  },
+  "references/rules/metadata.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.7741787,
+    "ast_hash": "c47d8f24b205ea4584d31260bbc71c10",
+    "semantic_hash": ""
+  },
+  "references/rules/payments.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.7741797,
+    "ast_hash": "2d9a044e752c76fd2192a354ac631d04",
+    "semantic_hash": ""
+  },
+  "references/rules/performance.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.7741807,
+    "ast_hash": "508ac2398cb0c5981123a70d495ace86",
+    "semantic_hash": ""
+  },
+  "references/rules/privacy.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.7741816,
+    "ast_hash": "9b2b40c4d61982f4b5375a69f55587e2",
+    "semantic_hash": ""
+  },
+  "references/rules/safety.md": {
+    "mtime": 1796958573.9246101,
+    "seen": 1796958602.7741823,
+    "ast_hash": "00e99c8cdbc1ffbe12b22402dc748ca3",
+    "semantic_hash": ""
+  },
+  "templates/REVIEW-NOTES-TEMPLATE.md": {
+    "mtime": 1796958573.9247882,
+    "seen": 1796958602.7741938,
+    "ast_hash": "2ff8cfa39f8549b7d7d04b63dd3fee25",
+    "semantic_hash": ""
+  },
+  "assets/android.png": {
+    "mtime": 1796958573.9168878,
+    "seen": 1796958602.7741947,
+    "ast_hash": "aad5d86ecd87788ec2e33aaf617dba5f",
+    "semantic_hash": ""
+  },
+  "assets/app-store-approval-thanks.png": {
+    "mtime": 1796958573.917512,
+    "seen": 1796958602.7741957,
+    "ast_hash": "86899071ffe83d19e27d457d2cfc4423",
+    "semantic_hash": ""
+  },
+  "assets/apple.png": {
+    "mtime": 1796958573.917512,
+    "seen": 1796958602.7741964,
+    "ast_hash": "4f658b9a7d067de5238644b78d8d09cc",
+    "semantic_hash": ""
+  },
+  "assets/first-try-approval.png": {
+    "mtime": 1796958573.917512,
+    "seen": 1796958602.7741973,
+    "ast_hash": "cb43133f471d8770ebd6199cd5df1106",
+    "semantic_hash": ""
+  }
+}
